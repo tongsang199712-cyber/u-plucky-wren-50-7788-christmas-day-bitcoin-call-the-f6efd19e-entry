@@ -16,14 +16,11 @@ import os
 ENTRY = (
     "Bitcoin trades near $47,100 on 7 December 2026 (CoinGlass), off a weekend low of "
     "$40,953, its lowest since January 2024, after falling 38% in 30 days. The trigger: "
-    "warnings from US security agencies and tech firms that AI advances threaten today's "
-    "cryptographic systems (Reuters, 7 Dec). US spot ETFs have lost $1.4bn in December so "
-    "far, $715.6m on 3 Dec alone, after a record $6.2bn of November outflows "
+    "US security and tech warnings that AI advances threaten today's cryptography (Reuters, 7 Dec). US spot ETFs have lost $1.4bn in December's first 4 sessions, $715.6m on 3 Dec alone, after a record $6.2bn of November outflows "
     "(Farside/TFTC). Forced selling looks largely flushed, and 18 quiet holiday days leave "
     "little time for a new trend, so the panic premium fades slowly while ETF redemptions "
     "cap any rebound. Call: BTC closes Christmas Day 2026 at $49,000, range "
-    "$43,000-$54,000, confidence 55%. Wrong if daily ETF outflows top $500m again, or a "
-    "fresh AI/quantum warning pushes BTC back below $41,000."
+    "$43,000-$54,000, confidence 55%. Wrong if daily ETF outflows top $500m again. A fresh AI/quantum warning in Christmas week cuts the call to the range's lower end."
 )
 
 MAX_CHARS = 800
